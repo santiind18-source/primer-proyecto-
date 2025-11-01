@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú One Piece - ¡Zarpa a la Aventura!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <!-- Enlace a Google Fonts para una fuente bonita y Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  <div class="particles-bg" id="particles-js"></div> <!-- Fondo de partículas -->
+  <header>
+    <a href="https://www.onepieceofficial.com/" target="_blank" class="logo">
+      <img src="Generated Image October 31, 2025 - 2_42PM (1).png" alt="Logo One Piece"> <!-- ¡Asegúrate de tener esta imagen! -->
+      <h2 class="one-piece lss">¡One Piece World!</h2>
+    </a>
+    <nav class="main-nav">
+        <a href="#" class="nav-link active"><span class="material-icons">home</span> Inicio</a>
+        <a href="#" class="nav-link"><span class="material-icons">local_offer</span> Recompensas</a>
+        <a href="#" class="nav-link"><span class="material-icons">group</span> Tripulación</a>
+        <a href="#" class="nav-link"><span class="material-icons">explore</span> Grand Line</a>
+    </nav>
+    <!-- Nuevo botón de modo oscuro/claro -->
+    <button id="theme-toggle" class="theme-toggle">Modo Oscuro</button>
+    <button class="menu-toggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+  </header>
+  <main>
+    <section class="hero-section">
+      <h1>¡Zarpa con los Sombrero de Paja!</h1>
+      <p>Embárcate en la aventura definitiva, descubre tesoros y forma parte de la tripulación más audaz.</p>
+      <button class="cta-button">¡Únete a la Aventura!</button>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <!-- Aquí agregamos el enlace a tu archivo main.js -->
+  <script src="main.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú One Piece - ¡Zarpa a la Aventura!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <!-- Enlace a Google Fonts para una fuente bonita y Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  <div class="particles-bg" id="particles-js"></div> <!-- Fondo de partículas -->
+
+  <header>
+    <a href="https://www.onepieceofficial.com/" target="_blank" class="logo">
+      <img src="Generated Image October 31, 2025 - 2_42PM (1).png" alt="Logo One Piece"> <!-- ¡Asegúrate de tener esta imagen! -->
+      <h2 class="one-piece lss">¡One Piece World!</h2>
+    </a>
+    <nav class="main-nav">
+        <a href="#" class="nav-link active"><span class="material-icons">home</span> Inicio</a>
+        <a href="#" class="nav-link"><span class="material-icons">local_offer</span> Recompensas</a>
+        <a href="#" class="nav-link"><span class="material-icons">group</span> Tripulación</a>
+        <a href="#" class="nav-link"><span class="material-icons">explore</span> Grand Line</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <h1>¡Zarpa con los Sombrero de Paja!</h1>
+      <p>Embárcate en la aventura definitiva, descubre tesoros y forma parte de la tripulación más audaz.</p>
+      <button class="cta-button">¡Únete a la Aventura!</button>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mainNav = document.querySelector('.main-nav');
+
+    menuToggle.addEventListener('click', () => {
+        mainNav.classList.toggle('active');
+        menuToggle.classList.toggle('active');
+    });
+
+    // Inicializar particles.js
+    particlesJS('particles-js', {
+      "particles": {
+        "number": {
+          "value": 80,
+          "density": {
+            "enable": true,
+            "value_area": 800
+          }
+        },
+        "color": {
+          "value": "#fcd742" // Amarillo de One Piece
+        },
+        "shape": {
+          "type": "circle",
+          "stroke": {
+            "width": 0,
+            "color": "#000000"
+          },
+          "polygon": {
+            "nb_sides": 5
+          },
+          "image": {
+            "src": "img/github.svg", // Podrías cambiar esto por un Jolly Roger si quieres
+            "width": 100,
+            "height": 100
+          }
+        },
+        "opacity": {
+          "value": 0.6,
+          "random": false,
+          "anim": {
+            "enable": false,
+            "speed": 1,
+            "opacity_min": 0.1,
+            "sync": false
+          }
+        },
+        "size": {
+          "value": 3,
+          "random": true,
+          "anim": {
+            "enable": false,
+            "speed": 40,
+            "size_min": 0.1,
+            "sync": false
+          }
+        },
+        "line_linked": {
+          "enable": true,
+          "distance": 150,
+          "color": "#fcd742", // Amarillo de One Piece para las líneas
+          "opacity": 0.4,
+          "width": 1
+        },
+        "move": {
+          "enable": true,
+          "speed": 6,
+          "direction": "none",
+          "random": false,
+          "straight": false,
+          "out_mode": "out",
+          "bounce": false,
+          "attract": {
+            "enable": false,
+            "rotateX": 600,
+            "rotateY": 1200
+          }
+        }
+      },
+      "interactivity": {
+        "detect_on": "canvas",
+        "events": {
+          "onhover": {
+            "enable": true,
+            "mode": "grab"
+          },
+          "onclick": {
+            "enable": true,
+            "mode": "push"
+          },
+          "resize": true
+        },
+        "modes": {
+          "grab": {
+            "distance": 140,
+            "line_linked": {
+              "opacity": 1
+            }
+          },
+          "bubble": {
+            "distance": 400,
+            "size": 40,
+            "duration": 2,
+            "opacity": 8,
+            "speed": 3
+          },
+          "repulse": {
+            "distance": 200,
+            "duration": 0.4
+          },
+          "push": {
+            "particles_nb": 4
+          },
+          "remove": {
+            "particles_nb": 2
+          }
+        }
+      },
+      "retina_detect": true
+    });
+  </script>
+</body>
+</html>
